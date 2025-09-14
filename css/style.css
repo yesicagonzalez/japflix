@@ -1,0 +1,46 @@
+.img-card-fit {
+    object-fit: cover;
+    width: 100%;
+    height: auto;
+}
+
+.img-cont {
+    height: 200px;
+    overflow: hidden;
+    background-color: beige;
+}
+
+.card-content{
+    height: 150px;
+    overflow: auto;
+}
+
+main {
+    min-height: calc(100vh - 100px);
+}
+
+.checked{
+    color: orange;
+}
+
+.offcanvas-top{
+    height: fit-content;
+}
+
+.movie-container {
+    display: flex;
+    justify-content: space-between;
+    color: #ced5dc;
+    border: 1px solid black;
+    margin-bottom: -1px;
+    padding: 15px;
+}
+
+.movie-container .info p {
+    color: rgb(175, 175, 175);
+    font-style: italic;
+}
+
+.movie-container .info h4 {
+    font-weight: bold;
+}
