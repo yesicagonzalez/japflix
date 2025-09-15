@@ -9,7 +9,7 @@
   <link href="css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
   <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js"></script>
+  <script src="js/script.js" defer></script>
 </head>
 
 <body class="bg-dark">
@@ -17,7 +17,7 @@
     <div class="text-center container">
       <div class="row py-lg-3">
         <div class="col-lg-6 col-md-8 mx-auto">
-          <h1 class="fw-light"><img src="img/japflix.png" alt=""></h1>
+          <h1 class="fw-light"><img src="img/japflix.png" alt="Japflix"></h1>
           <input type="search" class="form-control" name="buscar" id="inputBuscar" placeholder="Ej.: The Lion King">
           <button class="btn btn-primary m-2" id="btnBuscar">Buscar</button>
         </div>
@@ -27,6 +27,42 @@
     <div class="album">
       <ul class="list-group container" id="lista">
       </ul>
+    </div>
+
+    <div class="offcanvas offcanvas-top" tabindex="-1" id="offcanvasTop" aria-labelledby="offcanvasTopLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasTopLabel">Movie</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body" id="offcanvasBody">
+        ...
+      </div>
+      <div class="offcanvas-bottom">
+        <p id="movieGenres">Genres</p>
+        <div class="dropdown">
+          <button id="dropdownButton" class="btn btn-secondary dropdown-toggle" type="button" data-bs-autoClose="outside" data-bs-toggle="dropdown" aria-expanded="false">
+            More
+          </button>
+          <ul class="dropdown-menu">
+            <li>
+              <span class="dropdown-item-text" href="#">Year:</span>
+              <span id="year"></span>
+            </li>
+            <li>
+              <span class="dropdown-item-text" href="#">Runtime:</span>
+              <span id="runtime"></span>
+            </li>
+            <li>
+              <span class="dropdown-item-text" href="#">Budget:</span>
+              <span id="budget"></span>
+            </li>
+            <li>
+              <span class="dropdown-item-text" href="#">Revenue:</span>
+              <span id="revenue"></span>
+            </li>
+          </ul>
+        </div>
+      </div>
     </div>
   </main>
 

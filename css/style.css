@@ -44,3 +44,27 @@ main {
 .movie-container .info h4 {
     font-weight: bold;
 }
+
+.offcanvas-bottom {
+    display: flex;
+    justify-content: space-between;
+    height: fit-content;
+    transform: none;
+    padding: 15px;
+    align-items: center;
+}
+
+.offcanvas-bottom p {
+    margin: 0;
+    color: rgb(83, 83, 83);
+}
+
+.dropdown li {
+    display: flex;
+    justify-content: space-between;
+    align-items: anchor-center;
+}
+
+.dropdown span {
+    padding: .2rem 1rem;
+}
